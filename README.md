@@ -1,2 +1,12 @@
-# basic-crypto-tracker-box
-A simple crypto tracker project
+# Crypto Price Tracker
+
+Track cryptocurrency prices from the command line.
+
+Made with ❤️ by Alex
+
+## Setup
+
+```
+pip install requests
+python tracker.py
+```
